@@ -2,6 +2,8 @@
 
 # Inventory Management | Operations Dashboard
 
+[![CI checks](https://github.com/regvedpande/inventorymanagement/actions/workflows/ci-checks.yml/badge.svg)](https://github.com/regvedpande/inventorymanagement/actions/workflows/ci-checks.yml)
+
 `.NET MVC` &nbsp; `ADO.NET` &nbsp; `SQL Server`
 
 Inventory operations with products, suppliers, categories, dashboard insights and recoverable record deletion.
@@ -43,7 +45,7 @@ Start with the setup guide, then trace product CRUD through controller, service 
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-A portfolio-oriented, portfolio-oriented Inventory Management System built with **ASP.NET Core 8 MVC**, **ADO.NET**, and **Microsoft SQL Server**. Features a modern Bootstrap 5 dashboard, full CRUD operations, soft-delete with Recycle Bin, real-time low-stock alerts, and a comprehensive xUnit test suite.
+A portfolio-oriented Inventory Management System built with **ASP.NET Core 8 MVC**, **ADO.NET**, and **Microsoft SQL Server**. Features a modern Bootstrap 5 dashboard, full CRUD operations, soft-delete with Recycle Bin, real-time low-stock alerts, and a comprehensive xUnit test suite.
 
 </div>
 
