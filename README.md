@@ -1,8 +1,21 @@
+![Inventory Management — INVENTORY OPERATIONS](docs/portfolio/cover.svg)
+
 # Inventory Management | Operations Dashboard
 
-**.NET MVC · ADO.NET · SQL Server**
+`.NET MVC` &nbsp; `ADO.NET` &nbsp; `SQL Server`
 
 Inventory operations with products, suppliers, categories, dashboard insights and recoverable record deletion.
+
+[Start here](#start-here) · [Table of Contents](#table-of-contents) · [Features](#features) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Application showcase | What to explore |
+| :--- | :--- |
+| **Inventory and categories** | Supplier operations |
+| **xUnit tests** | See the implementation and project-specific notes below. |
 
 ## Start here
 
@@ -10,17 +23,17 @@ Start with the setup guide, then trace product CRUD through controller, service 
 
 | Code & documentation | Where to start |
 | --- | --- |
-| Core entry point | [RegvedInventoryDB](RegvedInventoryDB) |
-| Implementation reference | [RegvedInventoryDB.Tests](RegvedInventoryDB.Tests) |
-| Implementation reference | [SQL](SQL) |
-| Implementation reference | [SETUP.md](SETUP.md) |
-| Additional reference | [appsettings.example.json](appsettings.example.json) |
+| Start with | [RegvedInventoryDB](RegvedInventoryDB) |
+| Implementation | [RegvedInventoryDB.Tests](RegvedInventoryDB.Tests) |
+| Implementation | [SQL](SQL) |
+| Implementation | [SETUP.md](SETUP.md) |
+| Reference | [appsettings.example.json](appsettings.example.json) |
 
 > Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
 
 ---
 
-## Detailed project notes
+## Implementation guide
 
 <div align="center">
 
@@ -389,3 +402,7 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 **Author:** [Regved Pande](https://github.com/regvedpande) &middot; Built with ASP.NET Core 8 MVC
+
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
