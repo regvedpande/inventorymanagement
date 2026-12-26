@@ -15,6 +15,13 @@ namespace RegvedInventoryDB.Tests.Controllers
     {
         private readonly Mock<ICategoryService> _serviceMock = new();
 
+        private CategoryController BuildController() => new CategoryController(_serviceMock.Object)
+        {
+            TempData = new Microsoft.AspNetCore.Mvc.ViewFeatures.TempDataDictionary(
+                new Microsoft.AspNetCore.Http.DefaultHttpContext(),
+                Mock.Of<Microsoft.AspNetCore.Mvc.ViewFeatures.ITempDataProvider>())
+        };
+
         [Fact]
         public async Task Index_ReturnsViewResult_WithCategoryList()
         {
@@ -24,7 +31,7 @@ namespace RegvedInventoryDB.Tests.Controllers
                             new() { CategoryID = 1, CategoryName = "Electronics" },
                             new() { CategoryID = 2, CategoryName = "Furniture" }
                         });
-            var controller = new CategoryController(_serviceMock.Object);
+            var controller = BuildController();
 
             var result = await controller.Index();
 
@@ -38,7 +45,7 @@ namespace RegvedInventoryDB.Tests.Controllers
         {
             _serviceMock.Setup(s => s.GetCategoryByIdAsync(99))
                         .ReturnsAsync((Category?)null);
-            var controller = new CategoryController(_serviceMock.Object);
+            var controller = BuildController();
 
             var result = await controller.Details(99);
 
@@ -50,7 +57,7 @@ namespace RegvedInventoryDB.Tests.Controllers
         {
             _serviceMock.Setup(s => s.GetCategoryByIdAsync(1))
                         .ReturnsAsync(new Category { CategoryID = 1, CategoryName = "Electronics" });
-            var controller = new CategoryController(_serviceMock.Object);
+            var controller = BuildController();
 
             var result = await controller.Details(1);
 
@@ -64,7 +71,7 @@ namespace RegvedInventoryDB.Tests.Controllers
         {
             _serviceMock.Setup(s => s.CreateCategoryAsync(It.IsAny<Category>()))
                         .ReturnsAsync(true);
-            var controller = new CategoryController(_serviceMock.Object);
+            var controller = BuildController();
             var category   = new Category { CategoryName = "New Category" };
 
             var result = await controller.Create(category);
@@ -76,7 +83,7 @@ namespace RegvedInventoryDB.Tests.Controllers
         [Fact]
         public async Task Create_Post_WithInvalidModel_ReturnsView()
         {
-            var controller = new CategoryController(_serviceMock.Object);
+            var controller = BuildController();
             controller.ModelState.AddModelError("CategoryName", "Required");
 
             var result = await controller.Create(new Category());
@@ -87,7 +94,7 @@ namespace RegvedInventoryDB.Tests.Controllers
         [Fact]
         public async Task Edit_Post_WithIdMismatch_ReturnsBadRequest()
         {
-            var controller = new CategoryController(_serviceMock.Object);
+            var controller = BuildController();
             var result     = await controller.Edit(1, new Category { CategoryID = 99 });
             result.Should().BeOfType<BadRequestObjectResult>();
         }
@@ -97,7 +104,7 @@ namespace RegvedInventoryDB.Tests.Controllers
         {
             _serviceMock.Setup(s => s.DeleteCategoryAsync(1, false))
                         .ReturnsAsync(true);
-            var controller = new CategoryController(_serviceMock.Object);
+            var controller = BuildController();
 
             var result = await controller.Delete(1, false);
 
