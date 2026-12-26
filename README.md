@@ -1,4 +1,26 @@
-# Regved Inventory Management System
+# Inventory Management | Operations Dashboard
+
+**.NET MVC · ADO.NET · SQL Server**
+
+Inventory operations with products, suppliers, categories, dashboard insights and recoverable record deletion.
+
+## Start here
+
+Start with the setup guide, then trace product CRUD through controller, service and data access; inspect the xUnit tests.
+
+| Code & documentation | Where to start |
+| --- | --- |
+| Core entry point | [RegvedInventoryDB](RegvedInventoryDB) |
+| Implementation reference | [RegvedInventoryDB.Tests](RegvedInventoryDB.Tests) |
+| Implementation reference | [SQL](SQL) |
+| Implementation reference | [SETUP.md](SETUP.md) |
+| Additional reference | [appsettings.example.json](appsettings.example.json) |
+
+> Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
+
+---
+
+## Detailed project notes
 
 <div align="center">
 
@@ -8,7 +30,7 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-A production-grade, enterprise-ready Inventory Management System built with **ASP.NET Core 8 MVC**, **ADO.NET**, and **Microsoft SQL Server**. Features a modern Bootstrap 5 dashboard, full CRUD operations, soft-delete with Recycle Bin, real-time low-stock alerts, and a comprehensive xUnit test suite.
+A portfolio-oriented, portfolio-oriented Inventory Management System built with **ASP.NET Core 8 MVC**, **ADO.NET**, and **Microsoft SQL Server**. Features a modern Bootstrap 5 dashboard, full CRUD operations, soft-delete with Recycle Bin, real-time low-stock alerts, and a comprehensive xUnit test suite.
 
 </div>
 
